@@ -87,13 +87,3 @@ python pipeline.py
 ## Research Workflow
 
 Research Topic → Search Agent → Reader Agent → Writer Chain → Critic Chain → Research Report
-
-## Acknowledgements
-
-This project is based on the original work by **Akarsh Vyas**.
-
-Original Repository: https://github.com/AkarshVyas/Multi-agent-research-system
-
-Tutorial: https://www.youtube.com/watch?v=P22qI2RnNjA
-
-This repository is maintained as a learning and educational project, with attribution to the original source.
